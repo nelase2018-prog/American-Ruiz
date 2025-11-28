@@ -1,0 +1,5 @@
+{
+  "name": "URBANA GO - Comic Viewer",
+  "description": "A dynamic comic strip viewer visualizing the URBANA GO logistics story using Gemini for real-time image generation.",
+  "requestFramePermissions": []
+}
